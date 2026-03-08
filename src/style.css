@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+:root {
+  --primary: #D3C32A;
+  --background: #ffffff;
+  --text: #0A0A0A;
+  --text-muted : #808080;
+}
+
+@theme  {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-background: var(--background);
+  --color-text: var(--text);
+}
